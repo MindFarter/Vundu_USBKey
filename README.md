@@ -2,7 +2,7 @@
   <img src="docs/images/signin-window.png" alt="The Vundu_USBKey sign-in window: the site name, its own Mandelbrot picture, and big Yes and No buttons" width="300">
 </p>
 
-# Vundu_USBKey
+# Vundu_USBKey       [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/MindFarter/Vundu_USBKey)
 
 **Turn any ordinary USB stick into a passkey key.** Plug it in, unlock it with a 4-digit PIN (or by clicking your own pictures), and websites and apps let you in with a passkey. No passwords to remember.
 
