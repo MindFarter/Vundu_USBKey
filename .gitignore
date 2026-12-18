@@ -1,0 +1,23 @@
+# build output
+/vundu-usbkey
+/bin/
+/dist/
+*.test
+*.out
+
+# a stick image or copied vault must never be committed
+vault.bin
+vault.bin.tmp
+/vundu/
+
+# editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+__pycache__/
+*.pyc
+
+# local notes/tools
+.claude/
+.claude-mem/

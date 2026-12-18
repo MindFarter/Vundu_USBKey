@@ -1,0 +1,4 @@
+# Vundu_USBKey: let your user make the virtual passkey and let browsers talk to it.
+KERNEL=="uhid", GROUP="plugdev", MODE="0660"
+# The virtual key is the HID device with the placeholder id 1209:7a00 (see internal/uhid).
+SUBSYSTEM=="hidraw", KERNELS=="0003:1209:7A00.*", GROUP="plugdev", MODE="0660", TAG+="uaccess"
